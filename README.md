@@ -5,7 +5,7 @@ Antes da correção atmosférica (`Py6S`), as imagens brutas distribuídas pelo 
 
 -----------
 
-### **1. Empilhamento espectral e limpeza (`STAGE 1` e `STAGE 2`)**
+### **1. Empilhamento espectral e limpeza**
 
 **1.1 Padronização das bandas:** Agrupa os arquivos individuais por cena `(satélite, data, órbita, ponto, nível)` e empilha as 4 bandas espectrais na ordem fixa: **Blue (1), Green (2), Red (3) e NIR (4)** *(mapeando as bandas `13–16` no CBERS-4 e CBERS-4A e `1–4` no AMAZONIA-1)*.
 
@@ -15,7 +15,7 @@ Antes da correção atmosférica (`Py6S`), as imagens brutas distribuídas pelo 
 
 -----------
 
-### **2. Conversão física para reflectância TOA (`STAGE 3`)**
+### **2. Conversão física para reflectância TOA**
 
 O processamento é executado em blocos espaciais (*windows* de $1024 \times 1024$ pixels) para otimizar o uso de memória RAM e gravar o arquivo final `*_STACK_TOA.tif` (`float32`, compressão `DEFLATE`):
 
