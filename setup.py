@@ -29,9 +29,10 @@ setup(
     long_description_content_type="text/markdown",
     url="https://github.com/AOlivr/wfi-atmospheric-correction",
     packages=find_packages(),
-    # Se você tiver apenas arquivos .py soltos na raiz (sem subpastas de pacote),
-    # comente a linha 'packages=find_packages(),' acima e descomente a linha abaixo:
-    # py_modules=["wfi_pipeline"],
+    include_package_data=True,
+    package_data={
+        "wfi_pipeline": ["SRF/*.xlsx"],
+    },
     install_requires=install_requires,
     python_requires=">=3.9",
 )
