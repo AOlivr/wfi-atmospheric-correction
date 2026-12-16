@@ -75,6 +75,6 @@ O *script* automatiza a leitura dos metadados da imagem e o recorte dos dados at
 
 -----------
 
-### ** Declaração de transparência e uso de inteligência artificial generativa (IAG)**
+### Declaração de transparência e uso de inteligência artificial generativa (IAG)
 
 Declara-se o uso do Google Gemini (modelo Gemini 4 Hydrogen) no auxílio à refatoração, modularização e documentação do código-fonte em Python disponibilizado neste repositório. A metodologia científica, os parâmetros de calibração radiométrica, a modelagem de transferência radiativa atmosférica (6S/Py6S) e a validação física dos resultados foram sistematizados, executados e verificados pelos autores, que assumem total responsabilidade pelo conteúdo deste trabalho e de seu código associado.
