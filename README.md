@@ -72,3 +72,9 @@ O *script* automatiza a leitura dos metadados da imagem e o recorte dos dados at
 **4.3 Consulta e recorte via *streaming* (`M2T1NXAER v5.12.4`):** Acessa o produto horário do MERRA-2 (resolução espacial de $0.5^\circ \times 0.625^\circ$), seleciona a variável **`TOTEXTTAU`** (*Total Aerosol Extinction AOT 550 nm*) no passo temporal mais próximo ao horário de aquisição da imagem e recorta apenas o *bounding box* da cena.
 
 **4.4 Saída para o modelo 6S:** Calcula o valor médio de **AOT550** da cena para parametrizar o `Py6S` e exporta a grade recortada em formato NetCDF (`.nc`) para eventual inspeção espacial.
+
+-----------
+
+### ** Declaração de transparência e uso de inteligência artificial generativa (IAG)**
+
+Declara-se o uso do Google Gemini (modelo Gemini 4 Hydrogen) no auxílio à refatoração, modularização e documentação do código-fonte em Python disponibilizado neste repositório. A metodologia científica, os parâmetros de calibração radiométrica, a modelagem de transferência radiativa atmosférica (6S/Py6S) e a validação física dos resultados foram sistematizados, executados e verificados pelos autores, que assumem total responsabilidade pelo conteúdo deste trabalho e de seu código associado.
