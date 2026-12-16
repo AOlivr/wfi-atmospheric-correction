@@ -1,0 +1,10 @@
+numpy
+pandas
+openpyxl
+rasterio
+pyproj
+requests
+xarray
+netCDF4
+tqdm
+Py6S

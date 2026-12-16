@@ -1,0 +1,13 @@
+*.tif
+*.tiff
+*.nc
+*.nc4
+*.aux.xml
+Output_SR/
+_cache_merra2/
+.env
+_netrc
+.netrc
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
