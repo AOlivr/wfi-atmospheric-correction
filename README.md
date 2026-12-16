@@ -72,25 +72,3 @@ O *script* automatiza a leitura dos metadados da imagem e o recorte dos dados at
 **4.3 Consulta e recorte via *streaming* (`M2T1NXAER v5.12.4`):** Acessa o produto horário do MERRA-2 (resolução espacial de $0.5^\circ \times 0.625^\circ$), seleciona a variável **`TOTEXTTAU`** (*Total Aerosol Extinction AOT 550 nm*) no passo temporal mais próximo ao horário de aquisição da imagem e recorta apenas o *bounding box* da cena.
 
 **4.4 Saída para o modelo 6S:** Calcula o valor médio de **AOT550** da cena para parametrizar o `Py6S` e exporta a grade recortada em formato NetCDF (`.nc`) para eventual inspeção espacial.
-
-from wfi_pipeline import stacking, cleaning, toa_reflectance, sr_reflectance
-
-# O usuário define apenas a pasta onde estão as bandas individuais + arquivos .xml
-PASTA_TRABALHO = r"C:\Users\User\Downloads\Py6s"
-
-# 1. Empilha as bandas individuais (Blue, Green, Red, NIR) -> gera *_STACK.tif
-stacking(PASTA_TRABALHO)
-
-# 2. Remove as bandas individuais originais (mantendo XMLs e *_STACK.tif)
-cleaning(PASTA_TRABALHO)
-
-# 3. Converte o *_STACK.tif (DN) para reflectância TOA -> gera *_STACK_TOA.tif
-toa_reflectance(PASTA_TRABALHO)
-
-# 4. Consulta o AOT550 no MERRA-2 e converte *_STACK_TOA.tif para reflectância de superfície (6S)
-#    Salva os resultados em PASTA_TRABALHO / "Output_SR"
-sr_reflectance(
-    pasta_trabalho=PASTA_TRABALHO,
-    earthdata_user="seu_usuario_earthdata",
-    earthdata_pass="sua_senha_earthdata",
-)
